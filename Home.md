@@ -31,3 +31,4 @@ S058 | 채훈기 🐥
 
 - [PR Template](https://github.com/boostcamp-2020/IssueTracker-10/wiki/02.-PR-Template)
 - [Commit Template](https://github.com/boostcamp-2020/IssueTracker-10/wiki/03.-Commit-Template)
+- [Git Flows & Branch Naming Convention](https://github.com/boostcamp-2020/IssueTracker-10/wiki/04.-Git-Flows-&-Branch-Naming-Convention)
