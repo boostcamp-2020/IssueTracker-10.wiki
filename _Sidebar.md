@@ -10,7 +10,7 @@
   - [issue](https://github.com/boostcamp-2020/IssueTracker-10/wiki/02.-Issue-Template)
   - [pull request](https://github.com/boostcamp-2020/IssueTracker-10/wiki/05.-PR-Template)
 
-### Programming convention
+### Programming
 - web
 - [iOS](https://github.com/boostcamp-2020/IssueTracker-10/wiki/iOS-%EA%B3%84%ED%9A%8D%EC%84%9C)
 
