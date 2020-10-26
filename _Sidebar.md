@@ -1,7 +1,7 @@
-#### Team 10 🧑🏻‍💻
+### Team 10 🧑🏻‍💻
 - [팀 소개](https://github.com/boostcamp-2020/IssueTracker-10/wiki)
 
-#### Ground Rule
+### Ground Rule
 - [Common rule](https://github.com/boostcamp-2020/IssueTracker-10/wiki/01.-Ground-Rules)
 - [Commit message convention](https://github.com/boostcamp-2020/IssueTracker-10/wiki/03.-Commit-Template)
 - [Git flow](https://github.com/boostcamp-2020/IssueTracker-10/wiki/04.-Git-Flows-&-Branch-Naming-Convention)
@@ -10,7 +10,9 @@
   - [issue](https://github.com/boostcamp-2020/IssueTracker-10/wiki/02.-Issue-Template)
   - [pull request](https://github.com/boostcamp-2020/IssueTracker-10/wiki/05.-PR-Template)
 
+### Programming convention
+- web
+- [iOS](https://github.com/boostcamp-2020/IssueTracker-10/wiki/iOS-%EA%B3%84%ED%9A%8D%EC%84%9C)
 
-#### Daily Scrum
+### Daily Scrum
 
-#### Development
