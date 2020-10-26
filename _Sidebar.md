@@ -1,7 +1,8 @@
-# Team 10 🧑🏻‍💻
+### Team 10 🧑🏻‍💻
 
-# Ground Rule
+### Ground Rule
+- [common rule](https://github.com/boostcamp-2020/IssueTracker-10/wiki/01.-Ground-Rules)
 
-# Daily Scrum
+### Daily Scrum
 
-# Development
+### Development
