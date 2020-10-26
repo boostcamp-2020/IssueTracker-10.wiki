@@ -26,6 +26,7 @@ S058 | 채훈기 🐥
 ## Rules
 
 - [Ground Rules](https://github.com/boostcamp-2020/IssueTracker-10/wiki/01.-Ground-Rules)
+- [Issue Template](https://github.com/boostcamp-2020/IssueTracker-10/wiki/05.-Issue-Template)
 
 ## Style Guides
 
