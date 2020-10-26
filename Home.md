@@ -24,7 +24,7 @@ S058 | 채훈기 🐥
 18:30 ~ 19:00 | 기 | ✨ | ✨ | 코드 프리징 | 고
 
 ## Rules
-- ![Ground Rules](https://github.com/boostcamp-2020/IssueTracker-10/wiki/01.-Ground-Rules)
+- [Ground Rules](https://github.com/boostcamp-2020/IssueTracker-10/wiki/01.-Ground-Rules)
 
 ### PR Template
 
