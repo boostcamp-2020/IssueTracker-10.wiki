@@ -1,16 +1,5 @@
-# API 명세서
-
-## 공통 status code
-
-코드 | 설명
---- | ---
-200 | OK (정상 처리)
-400 | Bad Request (invalid한 요청)
-401 | Unauthorized (auth 토큰 invalid)
-404 | Not Found (존재하지 않는 API, 데이터를 찾을 수 없음)
-
-
 ## 이슈 API
+
 ### 필수 조건
 - header 정보
 ```json=
@@ -121,7 +110,48 @@ GET /api/issue
 }
 ```
 
-## 이슈 생성
+### 이슈 상세 조회
+```http
+GET /api/issue/{issueId}
+```
+
+- Response (success)
+```json=
+{
+    "message": "The request is successfully processed",
+    "data": {
+        "id": Number,
+        "title": String,
+        "state": Number,
+        "author": {
+            "id": Number,
+            "username": String,
+        },
+        "milestone": {
+            "id": Number,
+            "title": String,
+        },
+        "label": [
+            {
+                "id": Number,
+                "title": String,
+                "color": String,
+            },
+        ]
+        "commentCount": Number,
+        "createdAt": Date,
+        "assignee": [
+            {
+                "id": Number,
+                "avatar": String,
+                "username": String,
+            },
+        ]
+    }
+}
+```
+
+### 이슈 생성
 ```http
 POST /api/issue
 ```
@@ -152,7 +182,7 @@ code | 설명
 }
 ```
 
-## 이슈 제목 갱신
+### 이슈 제목 갱신
 ```http
 PUT /api/issue/{issueId}
 ```
@@ -179,7 +209,7 @@ code | 설명
 }
 ```
 
-## 이슈 디테일 관계 갱신
+### 이슈 디테일 관계 갱신
 ```http
 POST /api/issue/{issueId}/details
 ```
@@ -212,7 +242,7 @@ code | 설명
 }
 ```
 
-## 이슈 삭제
+### 이슈 삭제
 ```http
 DELETE /api/issue/{issueId}
 ```
@@ -224,6 +254,32 @@ code | 설명
 200 | 정상적으로 생성
 401 | 헤더에 토큰을 실지 않는 경우 (로그인 X)
 404 | 존재하지 않는 이슈를 삭제하고자 할 경우
+500 | 내부 서버 에러
+
+- Response
+``` json=
+{
+    "message": "The request is successfully processed"
+}
+```
+
+### 이슈 상태 갱신 (toggle)
+```http
+PUT /api/issue/{issueId}/state
+```
+- Request
+```json=
+{
+    "state": 0 || 1 (변경하고자 하는 값)
+}
+```
+- Response Status code
+
+code | 설명
+--- | ---
+200 | 정상적으로 삭제
+401 | 헤더에 토큰을 실지 않는 경우 (로그인 X)
+404 | 해당 id를 가지는 이슈가 존재하지 않는 경우
 500 | 내부 서버 에러
 
 - Response
