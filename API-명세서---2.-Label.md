@@ -12,7 +12,7 @@ code | 설명
 500 | 내부 서버 에러
 
 - Response
-```json
+```json=
 {
     "message": "The request is successfully processed"
     "data": [
