@@ -1,6 +1,5 @@
-## 코멘트 API
 
-### 이슈에 대한 코멘트 목록 조회
+## 이슈에 대한 코멘트 목록 조회
 ```http
 GET /api/issue/{issueId}/comment
 ```
@@ -34,7 +33,7 @@ code | 설명
 }
 ```
 
-### 코멘트 생성
+## 코멘트 생성
 ```http
 POST /api/issue/{issueId}/comment
 ```
@@ -60,7 +59,7 @@ code | 설명
 }
 ```
 
-### 코멘트 수정
+## 코멘트 수정
 ```http
 POST /api/issue/{issueId}/comment/{commentId}
 ```
@@ -87,7 +86,7 @@ code | 설명
 }
 ```
 
-### 코멘트 삭제
+## 코멘트 삭제
 ```http
 DELETE /api/issue/{issueId}/comment/{commentId}
 ```
