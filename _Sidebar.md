@@ -14,7 +14,11 @@
 - [iOS](https://github.com/boostcamp-2020/IssueTracker-10/wiki/iOS-%EA%B3%84%ED%9A%8D%EC%84%9C)
 
 ### API details 🗒
+- [common](https://github.com/boostcamp-2020/IssueTracker-10/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C---0.-Common)
 - [issue](https://github.com/boostcamp-2020/IssueTracker-10/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C---1.-Issue)
+- [label](https://github.com/boostcamp-2020/IssueTracker-10/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C---2.-Label)
+- [milestone](https://github.com/boostcamp-2020/IssueTracker-10/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C---3.-Milestone)
+- [comment](https://github.com/boostcamp-2020/IssueTracker-10/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C---4.-Comment)
 
 ### Daily Scrum
 - [10/26 1일차](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020-10-26-scrum)
