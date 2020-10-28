@@ -12,8 +12,10 @@
   - [pull request](https://github.com/boostcamp-2020/IssueTracker-10/wiki/05.-PR-Template)
 
 ### Programming
-- web
 - [iOS](https://github.com/boostcamp-2020/IssueTracker-10/wiki/iOS-%EA%B3%84%ED%9A%8D%EC%84%9C)
+
+## API details
+- [issue](https://github.com/boostcamp-2020/IssueTracker-10/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C---1.-Issue)
 
 ### Daily Scrum
 - [10/26 1일차](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020-10-26-scrum)
