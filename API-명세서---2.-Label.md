@@ -1,6 +1,4 @@
-## 레이블 API
-
-### 레이블 목록 조회
+## 레이블 목록 조회
 ```http
 GET /api/label
 ```
@@ -28,7 +26,7 @@ code | 설명
 }
 ```
 
-### 레이블 생성
+## 레이블 생성
 ```http
 POST /api/label
 ```
@@ -56,7 +54,7 @@ code | 설명
 }
 ```
 
-### 레이블 갱신
+## 레이블 갱신
 ```http
 PUT /api/label/{labelId}
 ```
@@ -84,7 +82,7 @@ code | 설명
 }
 ```
 
-### 레이블 삭제
+## 레이블 삭제
 ```http
 DELETE /api/label/{labelId}
 ```
