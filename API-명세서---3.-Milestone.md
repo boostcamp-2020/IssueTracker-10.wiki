@@ -1,7 +1,4 @@
-
-## 마일스톤 API
-
-### Mileston State
+## Mileston State
 ```json=
 {
     0: close,
@@ -9,7 +6,7 @@
 }
 ```
 
-### 마일스톤 목록 조회
+## 마일스톤 목록 조회
 ```http
 GET /api/milestone
 ```
@@ -40,7 +37,7 @@ code | 설명
 }
 ```
 
-### 마일스톤 세부 조회
+## 마일스톤 세부 조회
 ```http
 GET /api/milestone/{milestoneId}
 ```
@@ -68,7 +65,7 @@ code | 설명
 }
 ```
 
-### 마일스톤 추가
+## 마일스톤 추가
 ```http
 POST /api/milestone
 ```
@@ -96,7 +93,7 @@ code | 설명
 }
 ```
 
-### 마일스톤 갱신
+## 마일스톤 갱신
 ```http
 PUT /api/milestone/{milestoneId}
 ```
@@ -125,7 +122,7 @@ code | 설명
 }
 ```
 
-### 마일스톤 삭제
+## 마일스톤 삭제
 ```http
 DELETE /api/milestone/{milestoneId}
 ```
@@ -146,7 +143,7 @@ code | 설명
 }
 ```
 
-### 마일스톤 상태 갱신 (toggle)
+## 마일스톤 상태 갱신 (toggle)
 ```http
 PUT /api/milestone/{milestoneId}/state
 ```
