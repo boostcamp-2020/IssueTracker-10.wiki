@@ -6,7 +6,7 @@
 }
 ```
 
-## 이슈 정보 조회
+## 이슈 정보 조회 ❌
 > 이슈 목록 상단에 필요한 open/closed 개수 + 모달 창에 필요한 데이터
 ```http
 GET /api/all
@@ -44,7 +44,7 @@ GET /api/all
 }
 ```
 
-## 이슈 목록 조회
+## 이슈 목록 조회 ⛔️
 ```http
 GET /api/issue
 ```
@@ -99,7 +99,7 @@ GET /api/issue
 }
 ```
 
-## 이슈 상세 조회
+## 이슈 상세 조회 ⛔️
 ```http
 GET /api/issue/{issueId}
 ```
@@ -140,7 +140,7 @@ GET /api/issue/{issueId}
 }
 ```
 
-## 이슈 생성
+## 이슈 생성 ⛔️
 ```http
 POST /api/issue
 ```
