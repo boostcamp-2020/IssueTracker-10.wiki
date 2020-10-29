@@ -24,5 +24,6 @@
 - [10/26 1일차](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020-10-26-scrum)
 - [10/27 2일차](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020-10-27)
 - [10/28 3일차](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.10.28-Scrum)
+- [10/29 4일차](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.10.29-Scrum)
 
 ### Weekly Retrospective
