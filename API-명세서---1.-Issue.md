@@ -254,12 +254,13 @@ code | 설명
 
 ### 이슈 상태 갱신 (toggle)
 ```http
-PUT /api/issue/{issueId}/state
+PUT /api/issue/state
 ```
 - Request
 ```json=
 {
-    "state": 0 || 1 (변경하고자 하는 값)
+    "state": 0 || 1 (변경하고자 하는 값 close하고 싶을 때 0, open하고 싶을 때 1),
+    "issueIds": [...]
 }
 ```
 - Response Status code
