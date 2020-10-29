@@ -259,8 +259,8 @@ PUT /api/issue/state
 - Request
 ```json=
 {
-    "state": 0 || 1 (변경하고자 하는 값 close하고 싶을 때 0, open하고 싶을 때 1),
-    "issueIds": [...]
+    "state": 0 || 1 (변경하고자 하는 값 close하고 싶을 때 0, open하고 싶을 때 1) (required),
+    "issueIds": [...] (required)
 }
 ```
 - Response Status code
@@ -268,6 +268,7 @@ PUT /api/issue/state
 code | 설명
 --- | ---
 200 | 정상적으로 삭제
+400 | state나 issueIds가 없거나 state가 0 또는 1이 아닌 값일 때
 401 | 헤더에 토큰을 실지 않는 경우 (로그인 X)
 404 | 해당 id를 가지는 이슈가 존재하지 않는 경우
 500 | 내부 서버 에러
