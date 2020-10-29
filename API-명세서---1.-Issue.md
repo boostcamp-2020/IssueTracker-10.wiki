@@ -112,7 +112,7 @@ GET /api/issue/{issueId}
         "id": Number,
         "title": String,
         "state": Number,
-        "author": {
+        "user": {
             "id": Number,
             "username": String,
         },
