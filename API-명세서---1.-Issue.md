@@ -252,7 +252,7 @@ code | 설명
 }
 ```
 
-### 이슈 상태 갱신 (toggle)
+## 이슈 상태 갱신 (toggle)
 ```http
 PUT /api/issue/state
 ```
