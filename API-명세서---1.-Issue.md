@@ -150,7 +150,7 @@ POST /api/issue
 {
     "title": String (required),
     "content": String,
-    "label": [labelId, ...],
+    "labels": [labelId, ...],
     "assignees": [userId, ...],
     "milestone": [milestoneId, ...]
 }
