@@ -29,6 +29,6 @@
 - [10/30 5일차](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.10.30-Scrum)
 
 ### Peer Session
-
+- [1주차 피어세션](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020-10-30-peer)
 
 ### Weekly Retrospective
