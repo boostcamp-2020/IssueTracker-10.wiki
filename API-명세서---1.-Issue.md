@@ -171,7 +171,7 @@ code | 설명
 }
 ```
 
-## 이슈 제목 갱신
+## 이슈 제목 갱신 ⭕️
 ```http
 PUT /api/issue/{issueId}
 ```
@@ -231,8 +231,8 @@ code | 설명
 }
 ```
 
-## 이슈 삭제
-```http
+## 이슈 삭제 ⭕️
+```http 
 DELETE /api/issue/{issueId}
 ```
 
@@ -252,7 +252,7 @@ code | 설명
 }
 ```
 
-## 이슈 상태 갱신 (toggle)
+## 이슈 상태 갱신 (toggle) ⭕️
 ```http
 PUT /api/issue/state
 ```
