@@ -12,7 +12,7 @@
 
 ### Programming
 - [iOS](https://github.com/boostcamp-2020/IssueTracker-10/wiki/iOS-%EA%B3%84%ED%9A%8D%EC%84%9C)
-- [UI변경점](https://github.com/boostcamp-2020/IssueTracker-10/wiki/UI%EB%B3%80%EA%B2%BD%EC%A0%90)
+- [UI 변경점](https://github.com/boostcamp-2020/IssueTracker-10/wiki/UI%EB%B3%80%EA%B2%BD%EC%A0%90)
 
 ### API details 🗒
 - [common](https://github.com/boostcamp-2020/IssueTracker-10/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C---0.-Common)
