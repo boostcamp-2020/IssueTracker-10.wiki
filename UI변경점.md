@@ -10,7 +10,7 @@
 
 |변경전|변경후|
 |------|---|
-| <img src="https://user-images.githubusercontent.com/19145853/97649603-16d14a80-1a9b-11eb-9e49-d6eaab44a402.png?raw=true">|<img src="https://user-images.githubusercontent.com/19145853/97649493-ceb22800-1a9a-11eb-827d-4feb98d24fb8.png?raw=true">|
+| <img src="https://user-images.githubusercontent.com/19145853/97649603-16d14a80-1a9b-11eb-9e49-d6eaab44a402.png?raw=true" width="30%">|<img src="https://user-images.githubusercontent.com/19145853/97649493-ceb22800-1a9a-11eb-827d-4feb98d24fb8.png?raw=true" width="30%">|
 
 
 
