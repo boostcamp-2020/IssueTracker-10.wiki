@@ -31,3 +31,4 @@
 - [1주차 피어세션](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.10.30-peer)
 
 ### Weekly Retrospective
+- [1주차 마무리 회고]()
