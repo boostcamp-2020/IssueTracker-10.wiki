@@ -8,7 +8,13 @@
 
 ## 마일스톤 목록 조회
 ```http
-GET /api/milestone
+GET /api/milestone?state
+```
+
+- Request query (바디X)
+```
+/api/milestone?state=0 (closed)
+/api/milestone?state=1 (open)
 ```
 
 - Response Status code
