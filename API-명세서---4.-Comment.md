@@ -61,7 +61,7 @@ code | 설명
 
 ## 코멘트 수정
 ```http
-POST /api/issue/{issueId}/comment/{commentId}
+POST /api/comment/{commentId}
 ```
 - Request
 ```json=
@@ -88,7 +88,7 @@ code | 설명
 
 ## 코멘트 삭제
 ```http
-DELETE /api/issue/{issueId}/comment/{commentId}
+DELETE /api/comment/{commentId}
 ```
 
 - Response Status code
