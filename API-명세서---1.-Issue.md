@@ -99,7 +99,7 @@ GET /api/issue
 }
 ```
 
-## 이슈 상세 조회 ⛔️
+## 이슈 상세 조회 
 ```http
 GET /api/issue/{issueId}
 ```
