@@ -70,7 +70,7 @@ GET /api/issue
             "id": Number,
             "title": String,
             "state": Number,
-            "author": {
+            "user": {
                 "id": Number,
                 "username": String,
             },
