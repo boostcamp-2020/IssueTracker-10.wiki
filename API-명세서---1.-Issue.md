@@ -152,7 +152,7 @@ POST /api/issue
     "content": String,
     "labels": [labelId, ...],
     "assignees": [userId, ...],
-    "milestone": [milestoneId, ...]
+    "milestone": milestoneId
 }
 ```
 - Response Status code
