@@ -28,7 +28,7 @@ S058 | 채훈기 🐥
 | # |                              월                              | 화                                                           | 수        |    목     | 금        |
 | ----------- | :----------------------------------------------------------: | ------------------------------------------------------------ | --------- | :-------: | --------- |
 | 1주차       | [10/26](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020-10-26-scrum) | [10/27](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020-10-27) | [10/28](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.10.28-Scrum) | [10/29](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.10.29-Scrum) | [10/30](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.10.30-Scrum) |
-| 2주차       |                          [11/02](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.11.02-scrum)                           | [11/03]()                                                    | [11/04]() | [11/05]() | [11/06]() |
+| 2주차       |                          [11/02](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.11.02-scrum)                           | [11/03](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.11.03-scrum)                                                    | [11/04]() | [11/05]() | [11/06]() |
 | 3주차       |                          [11/09]()                           | [11/10]()                                                    | [11/11]() | [11/12]() | [11/13]() |
 
 ## Backlog
