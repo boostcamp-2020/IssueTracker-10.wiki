@@ -52,7 +52,7 @@ GET /api/issue
 - Filter (query string 정보 / **optional**)
 ```json=
 {
-    "state": "all" | "open" | "close" (default open),
+    "state": "all" | "open" | "closed" (default open),
     "author": userId,
     "label": labelId,
     "milestone": milestoneId,
