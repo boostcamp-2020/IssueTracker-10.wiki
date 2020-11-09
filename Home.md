@@ -29,7 +29,7 @@ S058 | 채훈기 🐥
 | ----------- | :----------------------------------------------------------: | ------------------------------------------------------------ | --------- | :-------: | --------- |
 | 1주차       | [10/26](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020-10-26-scrum) | [10/27](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020-10-27) | [10/28](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.10.28-Scrum) | [10/29](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.10.29-Scrum) | [10/30](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.10.30-Scrum) |
 | 2주차       |                          [11/02](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.11.02-scrum)                           | [11/03](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.11.03-scrum)                                                    | [11/04](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.11.04-scrum) | [11/05](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.11.05-Scrum) | [11/06](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.11.06-Scrum) |
-| 3주차       |                          [11/09]()                           | [11/10]()                                                    | [11/11]() | [11/12]() | [11/13]() |
+| 3주차       |                          [11/09](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.11.09-scrum)                           | [11/10]()                                                    | [11/11]() | [11/12]() | [11/13]() |
 
 ## Backlog
 - [구글 스프레드 시트](https://docs.google.com/spreadsheets/d/1EuBIlPTZk7xBFAkUquUIizwFApHUo1B9y8EUyKeIBO4/edit?usp=sharing)
