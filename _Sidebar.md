@@ -32,7 +32,7 @@
 - [11/05 9일차](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.11.05-Scrum)
 - [11/06 10일차](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.11.06-Scrum)
 - [11/09 11일차](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.11.09-scrum)
-
+- [11/09 12일차](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.11.10-scrum)
 ### Peer Session
 - [1주차 피어세션](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.10.30-peer)
 - [2주차 피어세션](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.11.06-peer)
