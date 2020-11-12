@@ -61,7 +61,7 @@ code | 설명
 
 ## 코멘트 수정
 ```http
-POST /api/comment/{commentId}
+PUT /api/comment/{commentId}
 ```
 - Request
 ```json=
