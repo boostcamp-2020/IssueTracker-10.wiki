@@ -119,6 +119,7 @@ GET /api/issue/{issueId}
         "milestone": {
             "id": Number,
             "title": String,
+            "percent": String,
         },
         "label": [
             {
