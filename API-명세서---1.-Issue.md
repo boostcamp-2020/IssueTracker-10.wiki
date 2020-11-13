@@ -17,14 +17,14 @@ GET /api/all
 {
     "message": "The request is successfully processed",
     "data": {
-        users: [
+        "users": [
             {
                 "id": Number,
                 "username": String,
                 "avatar": String
             }
         ],
-        labels: [
+        "labels": [
             {
                 "id": Number,
                 "title": String,
@@ -32,7 +32,7 @@ GET /api/all
                 "color": String
             }
         ],
-        milestones: [
+        "milestones": [
             {
                 "id": Number,
                 "title": String
