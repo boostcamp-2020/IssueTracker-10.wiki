@@ -54,7 +54,7 @@ GET /api/issue
 {
     "state": "all" | "open" | "closed" (default open),
     "author": userId,
-    "label": labelId,
+    "label": labelId (;로 구분한 문자열), 
     "milestone": milestoneId,
     "assignee": userId,
     "search": 검색 할 단어
