@@ -67,6 +67,8 @@ GET /api/issue
     "message": "The request is successfully processed",
     "data": [
         {
+            "openCount": Number,
+            "closedCount": Number,
             "id": Number,
             "title": String,
             "state": Number,
