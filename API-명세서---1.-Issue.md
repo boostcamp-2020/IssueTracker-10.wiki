@@ -17,8 +17,6 @@ GET /api/all
 {
     "message": "The request is successfully processed",
     "data": {
-        openCount: Number,
-        closedCount: Number,
         users: [
             {
                 "id": Number,
