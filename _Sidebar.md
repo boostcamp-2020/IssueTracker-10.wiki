@@ -44,4 +44,4 @@
 ### Weekly Retrospective
 - [1주차 마무리 회고](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.10.30-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
 - [2주차 마무리 회고](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.11.06-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
-- [3주차 마지막 회고](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2011.11.13-%EB%A7%88%EC%A7%80%EB%A7%89-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
+- [3주차 마지막 회고](https://github.com/boostcamp-2020/IssueTracker-10/wiki/2020.11.13-%EB%A7%88%EC%A7%80%EB%A7%89-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
